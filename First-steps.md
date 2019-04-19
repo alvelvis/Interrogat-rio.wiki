@@ -8,4 +8,4 @@ On the right side of the /interrogar-ud/ page, you'll see a block of contents wi
 
 You can find a description of the 4 searching criteria in the next Wiki page, [Query criteria](Query-criteria).
 
-Once you built your search pattern, you can choose whether you will save the query results or not, by picking "Teste" or "Salvar" on the searching page.
+Once you built your search pattern, you can choose whether you will store the query results in your local repository or you are just testing a command, by picking "Teste" or "Salvar" on the searching page.
