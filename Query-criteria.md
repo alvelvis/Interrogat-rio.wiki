@@ -11,7 +11,7 @@ The second criteria looks for a given token with the value A in the Xth column w
 
 * 3) Independent Regexes
 
-The third criteria makes you able to check for the trueness of falseness of different regular expressions in the same sentence.
+The third criteria makes you able to check for the trueness or falseness of different regular expressions in the same sentence.
 
 * 4) Parents and children
 
