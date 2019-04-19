@@ -7,7 +7,7 @@ Given that, in .conllu files, each token is separated by new line characters ("\
 
 * 2) Absence of B child of A
 
-The second criteria looks for a given token with the value A in the Xth column which does not have a token with the value B in its Yth column. See the examples to have a glimpse on when it can be a useful criteria.
+The second criteria looks for a given token with the value A in the Xth column which does not have a token with the value B in its Yth column. See the examples on the sidebar to have a glimpse on when it can be a useful criteria.
 
 * 3) Independent Regexes
 
