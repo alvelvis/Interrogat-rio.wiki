@@ -1,4 +1,4 @@
-In order to deploy Interrogatório using Ubuntu/Apache2, run the following commands in the web server:
+In order to deploy Interrogatório using Ubuntu/Apache2, run the following commands in the web server console:
 
 1) Install Apache2:
 
