@@ -83,15 +83,15 @@ In case you want to activate an authentication step so that only known users wil
     $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
 ```
 
-5) Restart Apache2:
-
-```
-    $ sudo service apache2 restart
-```
-
 ```
 AuthType Basic
 AuthName "Restricted Content"
 AuthUserFile /etc/apache2/.htpasswd
 Require valid-user
+```
+
+5) Restart Apache2:
+
+```
+    $ sudo service apache2 restart
 ```
