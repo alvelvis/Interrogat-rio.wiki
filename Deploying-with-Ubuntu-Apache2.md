@@ -19,7 +19,7 @@ $ sudo git clone https://github.com/alvelvis/Interrogat-rio
 ```
 $ cd Interrogat-rio
 $ pip3 install -r requirements.txt
-$ sh install_interrogatorio.sh
+$ sudo sh install_interrogatorio.sh
 ```
 
 3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the text that follows the command inside it (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file). Remember to edit the line `ServerName`.
@@ -34,8 +34,7 @@ $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
     DocumentRoot /var/www/Interrogat-rio/www
 
     ScriptAlias /cgi-bin /var/www/Interrogat-rio/www/cgi-bin
-    <Directory "/var/www/Interrogat-rio/www/cgi-bin">
-        AllowOverride None
+    <Directory /var/www/Interrogat-rio/www/cgi-bin>
         Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
         AddHandler cgi-script .py .cgi
         Order deny,allow
@@ -93,7 +92,7 @@ $ sudo htpasswd -c /etc/apache2/.htpasswd USERNAME
 $ sudo htpasswd /etc/apache2/.htpasswd USERNAME
 ```
 
-4) Edit Interrogatório virtual host file, adding the text that follows the command inside the `<Directory /var/www/Interrogat-rio>` tag (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file):
+4) Edit Interrogatório virtual host file, adding the text that follows the command inside the `<Directory /var/www/Interrogat-rio>` block (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file):
 
 ```
 $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
