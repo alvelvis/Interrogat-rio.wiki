@@ -1,0 +1,1 @@
+In order to deploy Interrogatório using Ubuntu/Apache2, follow the commands in the web server:
