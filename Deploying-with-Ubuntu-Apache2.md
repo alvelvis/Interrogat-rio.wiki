@@ -21,10 +21,13 @@ In order to deploy Interrogatório using Ubuntu/Apache2, run the following comma
     $ sh install_interrogatorio.sh
 ```
 
-3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the following text:
+3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the text that follows the command inside it (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
 
 ```
     $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
+```
+
+```
 ```
 
 4) Activate the newly created virtual host:
@@ -39,7 +42,7 @@ In order to deploy Interrogatório using Ubuntu/Apache2, run the following comma
     $ sudo a2enmod cgi
 ```
 
-6) Set the default language default: edit the file `/etc/apache2/apache2.conf`, look for `LANG` (shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save) and change the value to `C.UTF-8`:
+6) Set the default language default: edit the file `/etc/apache2/apache2.conf`, look for `LANG` (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save) and change the value to `C.UTF-8`:
 
 ```
     $ sudo nano /etc/apache2/apache2.conf
@@ -74,7 +77,7 @@ In case you want to activate an authentication step so that only known users wil
     $ sudo htpasswd /etc/apache2/.htpasswd USERNAME
 ```
 
-4) Edit Interrogatório virtual host file, adding the text below inside the "<Directory>" tag (shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
+4) Edit Interrogatório virtual host file, adding the text below inside the "<Directory>" tag (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
 
 ```
     $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
