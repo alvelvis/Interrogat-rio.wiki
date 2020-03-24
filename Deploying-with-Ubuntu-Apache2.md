@@ -42,7 +42,7 @@ In order to deploy Interrogatório using Ubuntu/Apache2, run the following comma
     $ sudo a2enmod cgi
 ```
 
-6) Set the default language default: edit the file `/etc/apache2/apache2.conf`, look for `LANG` (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save) and change the value to `C.UTF-8`:
+6) Set the default language: edit the file `/etc/apache2/apache2.conf`, look for `LANG=` and change the value to `C.UTF-8` (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
 
 ```
     $ sudo nano /etc/apache2/apache2.conf
