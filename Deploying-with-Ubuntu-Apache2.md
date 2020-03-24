@@ -54,7 +54,7 @@ In order to deploy Interrogatório using Ubuntu/Apache2, run the following comma
     $ sudo service apache2 start
 ```
 
-## Optional:
+## Optional: Apache2 authentication
 
 In case you want to activate an authentication step so that only known users will have access to Interrogatório, run the following commands:
 
