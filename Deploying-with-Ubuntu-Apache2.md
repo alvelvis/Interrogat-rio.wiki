@@ -41,7 +41,6 @@ $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
         Allow from all
         PassEnv LANG
     </Directory>
-
 </VirtualHost>
 ```
 
