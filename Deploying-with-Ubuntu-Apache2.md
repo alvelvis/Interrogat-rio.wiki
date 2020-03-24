@@ -18,6 +18,7 @@ $ sudo git clone https://github.com/alvelvis/Interrogat-rio
 
 ```
 $ cd Interrogat-rio
+$ pip3 install -r requirements.txt
 $ sh install_interrogatorio.sh
 ```
 
