@@ -77,7 +77,7 @@ In case you want to activate an authentication step so that only known users wil
     $ sudo htpasswd /etc/apache2/.htpasswd USERNAME
 ```
 
-4) Edit Interrogatório virtual host file, adding the text below inside the `<Directory /var/www/Interrogat-rio>` tag (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
+4) Edit Interrogatório virtual host file, adding the text that follows the command inside the `<Directory /var/www/Interrogat-rio>` tag (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
 
 ```
     $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
