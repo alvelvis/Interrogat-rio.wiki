@@ -21,7 +21,7 @@ $ cd Interrogat-rio
 $ sh install_interrogatorio.sh
 ```
 
-3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the text that follows the command inside it (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save). Remember to edit the line `ServerName`.
+3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the text that follows the command inside it (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file). Remember to edit the line `ServerName`.
 
 ```
 $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
@@ -57,7 +57,7 @@ $ sudo a2ensite interrogatorio
 $ sudo a2enmod cgi
 ```
 
-6) Set the default language: edit the file `/etc/apache2/envvars`, look for `export LANG=` and change the value to `C.UTF-8` (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
+6) Set the default language: edit the file `/etc/apache2/envvars`, look for `export LANG=` and change the value to `C.UTF-8` (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file):
 
 ```
 $ sudo nano /etc/apache2/envvars
@@ -92,7 +92,7 @@ $ sudo htpasswd -c /etc/apache2/.htpasswd USERNAME
 $ sudo htpasswd /etc/apache2/.htpasswd USERNAME
 ```
 
-4) Edit Interrogatório virtual host file, adding the text that follows the command inside the `<Directory /var/www/Interrogat-rio>` tag (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
+4) Edit Interrogatório virtual host file, adding the text that follows the command inside the `<Directory /var/www/Interrogat-rio>` tag (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file):
 
 ```
 $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
