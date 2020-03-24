@@ -14,6 +14,13 @@ In order to deploy Interrogatório using Ubuntu/Apache2, run the following comma
     $ sudo git clone https://github.com/alvelvis/Interrogat-rio
 ```
 
+3) Install the needed packages:
+
+```
+    $ cd Interrogat-rio
+    $ sh install_interrogatorio.sh
+```
+
 3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the following text:
 
 ```
@@ -48,7 +55,7 @@ In order to deploy Interrogatório using Ubuntu/Apache2, run the following comma
 
 In case you want to activate an authentication step so that only known users will have access to Interrogatório, run the following commands:
 
-1) Download the Apache2 authentication package:
+1) Download Apache2 authentication package:
 
 ```
     $ sudo apt-get update
