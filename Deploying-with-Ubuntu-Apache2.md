@@ -2,47 +2,47 @@ In order to deploy Interrogatório using Ubuntu/Apache2, run the following comma
 
 1) Install Apache2:
 
-
+```
     $ sudo apt-get update
     $ sudo apt-get install apache2
-
+```
 
 2) Clone Interrogatório repository in `/var/www`:
 
-
+```
     $ cd /var/www
     $ sudo git clone https://github.com/alvelvis/Interrogat-rio
-
+```
 
 3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the following text:
 
-
+```
     $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
-
+```
 
 4) Activate the newly created virtual host:
 
-
+```
     $ sudo a2ensite interrogatorio
+```
 
+5) Activate `cgi` mod:
 
-5) Activate `cgi`:
-
-
+```
     $ sudo a2enmod cgi
-
+```
 
 6) Set the default language default: edit the file `/etc/apache2/apache2.conf`, look for `LANG` (shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save) and change the value to `C.UTF-8`:
 
-
+```
     $ sudo nano /etc/apache2/apache2.conf
-
+```
 
 7) Start Apache2:
 
-
+```
     $ sudo service apache2 start
-
+```
 
 ## Optional:
 
@@ -50,34 +50,34 @@ In case you want to activate an authentication step so that only known users wil
 
 1) Download the Apache2 authentication package:
 
-
+```
     $ sudo apt-get update
     $ sudo apt-get install apache2 apache2-utils
-
+```
 
 2) Create the first user credentials, changing the "USERNAME" in the command below:
 
-
+```
     $ sudo htpasswd -c /etc/apache2/.htpasswd USERNAME
-
+```
 
 3) To add new users, run the following command for each user, changing the "USERNAME":
 
-
+```
     $ sudo htpasswd /etc/apache2/.htpasswd USERNAME
-
+```
 
 4) Edit Interrogatório virtual host file, adding the text below inside the "<Directory>" tag (shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save):
 
-
+```
     $ sudo nano /etc/apache2/sites-available/interrogatorio.conf
-
+```
 
 5) Restart Apache2:
 
-
+```
     $ sudo service apache2 restart
-
+```
 
 ```
 AuthType Basic
