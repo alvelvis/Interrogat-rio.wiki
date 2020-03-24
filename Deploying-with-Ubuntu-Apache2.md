@@ -11,7 +11,7 @@ $ sudo apt-get install apache2
 
 ```
 $ cd /var/www
-$ sudo git clone https://github.com/alvelvis/Interrogat-rio
+$ sudo git clone https://github.com/alvelvis/Interrogat-rio --recursive
 ```
 
 3) Install the needed packages:
