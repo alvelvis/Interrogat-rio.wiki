@@ -19,8 +19,10 @@ $ sudo git clone https://github.com/alvelvis/Interrogat-rio --recursive
 ```
 $ cd Interrogat-rio
 $ pip3 install -r requirements.txt
-$ sudo sh install_interrogatorio.sh
+$ sudo sh run_interrogatorio.sh
 ```
+
+After the server is started for the first time, press `Ctrl+C` to terminate it.
 
 3) Configure Interrogatório virtual host inside Apache2, creating a new file and pasting the text that follows the command inside it (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file). Remember to edit the line `ServerName`.
 
