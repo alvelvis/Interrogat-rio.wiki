@@ -19,7 +19,8 @@ $ sudo git clone https://github.com/alvelvis/Interrogat-rio --recursive
 ```
 $ cd Interrogat-rio
 $ pip3 install -r requirements.txt
-$ sudo sh run_interrogatorio.sh
+$ sudo sh install_interrogatorio.sh
+$ ln -rs www/cgi-bin www/interrogar-ud www/cgi-bin
 ```
 
 After the server is started for the first time, press `Ctrl+C` to terminate it.
