@@ -1,5 +1,3 @@
-# Exemplos de busca e de correção em lote
-
 Para utilizar o Interrogatório, o usuário pode fazer buscas utilizando expressões regulares (1), Python Simplificado (2) ou scripts em Python tanto para buscas (3) quanto para corrigir frases em lote (4).
 
 ## 1. Expressões regulares
