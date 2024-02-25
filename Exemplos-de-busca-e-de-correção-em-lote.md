@@ -1,4 +1,4 @@
-Para utilizar o Interrogatório, o usuário pode fazer buscas utilizando expressões regulares (1), Python Simplificado (2) ou scripts em Python tanto para buscas (3) quanto para corrigir frases em lote (4). Além disso, sugerimos uma estratégia para buscar todas as frases de um corpus quando o corpus precisa passar por um processo de (re)sentenciação ou (re)tokenização manual, o que também pode ser feito pelo Interrogatório.
+Para utilizar o Interrogatório, o usuário pode fazer buscas utilizando expressões regulares (1), Python Simplificado (2) ou scripts em Python tanto para buscas (3) quanto para corrigir frases em lote (4). Além disso, sugerimos uma estratégia para buscar todas as frases de um corpus quando o corpus precisa passar por um processo de (re)sentenciação ou (re)tokenização manual, o que também pode ser feito pelo Interrogatório (5).
 
 ## 1. Expressões regulares
 
