@@ -2,6 +2,8 @@ Para utilizar o Interrogatório, o usuário pode fazer buscas utilizando express
 
 ## 1. Expressões regulares
 
+Expressões regulares buscam pelo conteúdo da frase no formato CoNLL-U (um token por linha, `\n`, e um atributo por coluna, `\t`).
+
 ```
 (.*dizer.*)\n(.*PROPN)
 (.*NOUN.*)(\n.*ADJ.*)*\n(.*PROPN.*appos)
@@ -34,11 +36,11 @@ if token.upos == "NUM" and regex("[na]mod", token.deprel):
 
 Se o seu interesse é por utilizar a função de "modificar tokenização" (ou sentenciação) do Interrogatório, uma estratégia pode ser buscar por todas as frases do corpus e, lendo uma a uma, identificar as que precisam ter a tokenização modificada.
 
-A busca seria a seguinte:
+A busca seria a seguinte,
 
 ```
 word = ".*"
 ```
 
-Onde todas as palavras do corpus seriam retornadas para o usuário. Então, clicando em "editar anotação" de qualquer uma das frases, a página de inquérito será aberta, por onde o usuário poderá usar a função de "modificar tokenização".
+onde todas as palavras do corpus seriam retornadas para o usuário. Então, clicando em "editar anotação" de qualquer uma das frases, a página de inquérito será aberta, por onde o usuário poderá usar a função de "modificar tokenização".
 
