@@ -2,8 +2,6 @@ Para utilizar o Interrogatório, o usuário pode fazer buscas utilizando express
 
 ## 1. Expressões regulares
 
-Expressões regulares buscam pelo conteúdo da frase no formato CoNLL-U (um token por linha, `\n`, e um atributo por coluna, `\t`).
-
 ```
 (.*dizer.*)\n(.*PROPN)
 (.*NOUN.*)(\n.*ADJ.*)*\n(.*PROPN.*appos)
